@@ -144,7 +144,8 @@
   .btn.is-disabled{opacity:.35;pointer-events:none}
   .form-err{color:#e8a0a0;font-size:.85rem;margin-top:14px;min-height:0}
   .form-err:empty{display:none}
-  input[type=datetime-local]{color-scheme:dark;width:100%;background:var(--black);border:1px solid var(--line);color:var(--white);padding:13px 16px;border-radius:10px;font-size:1rem;font-family:inherit;outline:none}
+  input[type=datetime-local]{display:block;color-scheme:dark;width:100%;min-width:0;max-width:100%;background:var(--black);border:1px solid var(--line);color:var(--white);padding:13px 16px;border-radius:10px;font-size:1rem;font-family:inherit;outline:none}
+  input[type=datetime-local]::-webkit-date-and-time-value{min-height:1.2em;text-align:left}
   .rates{margin-top:18px;font-size:.74rem;color:#6b6e74;line-height:1.7}
 
   /* VEHICLE */
@@ -187,7 +188,8 @@
     .contact-box{padding:30px}
   }
   @media (max-width:520px){
-    .row{grid-template-columns:1fr}
+    .row{grid-template-columns:minmax(0,1fr)}
+    .wa{display:none}
     .panel,.result{padding:24px}
     nav .btn{display:none}
   }
